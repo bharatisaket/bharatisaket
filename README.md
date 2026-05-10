@@ -1,24 +1,19 @@
 # Hi, I'm Saket 👋
 
-I am a data-driven Product Manager with a foundation in Computer Engineering. I specialize in bridging the gap between complex technical architecture and strategic business value, shipping everything from GenAI automation tools to scalable financial systems. 
+I love technology, product strategy, and figuring out how complex things work. 
 
-Most of my work revolves around translating complex business requirements into clear technical roadmaps, optimizing UX, and driving high-scale revenue growth. 
+I'm a data-driven Product Manager with a Computer Engineering background. While my day job involves scaling enterprise systems and defining GTM strategies, I use this GitHub as my personal sandbox. I love building Streamlit apps and playing with AI models just for fun, to learn, and to bring cool side projects to life. 
 
-### What I work on
+### 🛠️ What I do
+* **Build & Experiment:** Crafting specialized GenAI apps, testing prompt engineering, and building clean UIs with Python and Streamlit.
+* **Product & Strategy:** Translating complex business requirements into clear technical roadmaps and optimizing UX. 
+* **System Design:** Modernizing legacy architectures and leveraging data to drive product adoption.
 
-* 🤖 **AI/ML Products:** Spearheading strategy and MVP launches for GenAI tools that automate custom-tailored solutions for complex architectures.
-* 📈 **Product Strategy & GTM:** Designing value propositions, defining tiered pricing models, and driving user adoption for enterprise tools.
-* ⚙️ **System Modernization:** Migrating legacy reporting systems to scalable 3-tier architectures and digitizing workflows to reduce manual intervention.
-* 📊 **Data-Driven UX:** Leveraging data, user insights, and API structures to improve product adoption and discover contextual cross-sell opportunities.
-
-### About Me
-
-* 🚀 **Product Manager at Tata Communications**, driving the product lifecycle, GTM strategy, and AI innovation for Hybrid WAN and SASE portfolios.
-* 💼 Previously modernized Treasury reporting infrastructure and digitized customer workflows as an Assistant Manager at **Axis Bank**.
-* 🎓 Holds an MBA from **IIM Indore** and a B.E. in Computer Engineering from **Pune Institute of Computer Technology (PICT)**.
-* 🛠️ **Tech Stack & Tools:** Python, SQL, REST APIs, JIRA, Figma, Agile methodologies, and System Design.
-* 🌱 I'm passionate about the intersection of AI, Fintech, and user-centric B2C experiences. 
-* 🏎️ Outside of work, I'm always up for a chat about tech strategy, consumer products, or Formula 1!
+### 💼 Background
+* **PM @ Tata Communications** (Hybrid WAN, SASE, & AI Innovation)
+* **Ex-Axis Bank** (Treasury & Workflow Digitization)
+* **MBA @ IIM Indore** | **B.E. Computer Engineering @ PICT**
 
 ---
-*Let's connect!* [LinkedIn](https://www.linkedin.com/in/saket-bharati-2a615a148/) | [Email](mailto:bharatisaket@gmail.com)
+When I'm not building, I'm usually watching cricket, keeping up with F1, exploring a new anime, or planning my next travel destination. Always up for a chat! 🏏🏎️🍜✈️
+[LinkedIn](https://www.linkedin.com/in/saket-bharati-2a615a148/) | [Email](mailto:bharatisaket@gmail.com)
